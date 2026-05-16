@@ -1,0 +1,152 @@
+<html> 
+<head> 
+</head> 
+<body style ="background-color : black"> 
+<br><br> 
+<marquee behavior ="scroll" direction ="up"><font color ="white"><font size ="60"> DATA WAREHOUSE AND DATA MINING </font></marquee><br><br> 
+
+<nav> 
+<h2> 
+<font color ="white"><a href="C:\Users\Admin\Downloads\ggplots.html#dwh"> DATA WAREHOUSE </a></font>| 
+<font color ="white"><a href="C:\Users\Admin\Downloads\ggplots.html#olap"> OLAP </a></font>| 
+<font color ="white"><a href="C:\Users\Admin\Downloads\ggplots.html#spatial"> SPATIAL DATABASES </a></font>| 
+<font color ="white"><a href="C:\Users\Admin\Downloads\ggplots.html#others"> OTHERS </a></font>| 
+<font color ="white"><a href="C:\Users\Admin\Downloads\ggplots.html#decision tree"> DECISION TREES </a></font>| 
+<font color ="white"><a href="C:\Users\Admin\Downloads\ggplots.html#datamining"> DATA MINING </a></font> 
+</h2></nav> 
+<br><br> 
+<section id ="dwh" style ="background-color :white"> 
+	A dwh --- query and analysis only , the dwh is essentialy --- subject oriented – nonvolatile – integrated – time variant – historical data . <br> 
+advocates Bi , there are some differences between a dwh and OLTP database : <br><ol type ="a"><li>
+dwh --- query , analysis oltp --- transactions </li><li>
+	Dwh --- de normalized tables oltp --- normalized tables</li><li> 
+	Dwh ---- historical data oltp ---- transient data </li><li>
+	Dwh --- BI oltp --- transactions</li><li> 
+	Dwh ---- slice and dice data unlike oltp </li><li>	Dwh --- roll up data , drill down unlike oltp</li><li> 	Dwh ---- real time , federated , distributed oltp --- data marts , etc </li>
+<li> 	Dwh e.gs – Erwin , cognos oltp e.gs ---data marts , etc </li><li> 
+	OLAP based on dwh performs faster data indexing unlike oltp</li></ol> 
+<br><br>  
+	A dwh --- 3 tier layered architecture that has following layers : <br><ol type ="1"><li> 
+	Bottom layer --- centralized RDBMS servers and MDDBMS --- parallel processing and improved scalability </li><li> 
+	Middle layer --- OLAP servers </li><li> 
+	Top layer --- user programs that interact with OLAP servers</li></ol><br><br> 
+
+<a target="_blank" href="https://datawarehouseinfo.com/data-warehouse-architecture/"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHFCm1PS7To5jVRFsHth_Hr3njMqJQiyc-BA&s" alt ="h" width ="350" height ="350"></a> 
+<br><br> 
+
+</section> 
+<br><br> 
+
+<section id ="olap" style ="background-color :LightBlue"> 
+	OLAP ---- online analytical processing ---- query + analysis ---- faster indexing of precomputed summarized data ---- de normalized tables ---- historical data<br> 
+ --- operational intelligence --- slice + dice data ---- roll up data , drill down ----- olap servers --- ROLAP and 	MOLAP. ROLAP  more scalable <br> 
+and less flexible than MOLAP , olap examples --- Erwin , cognos , power builder, informatica , olap--- in conformity of FASMI  principles <br><br> 
+
+	<a target="_blank" href="#OLAP servers"> OLAP  servers </a>  can be ROLAP , MOLAP , HOLAP . ROLAP more scalable and less flexible than MOLAP <br> 
+
+MOLAP  where if nos of dimensions of data cubes >3 are poly cubes and storage in array multi – dimensional storage search engines .<br> 
+ MOLAP---  less scalable more flexible than ROLAP <br> 
+HOLAP  includes higher scalability of ROLAP +  greater flexibility of MOLAP  servers<br><br> 
+ 
+	<b> Typical OLAP  operations on multi – dimensional databases </b> : <br> 
+1)	Roll up--- from low --high level abstraction in generalization <br> 
+2)	Drill down ---- from high - low level abstraction  in specialization <br> 
+3)	Slice and dice data ---- perform projections on dimensions of data cubes <br> 
+4)	Pivot data --- rotate and cross – tabulate data <br> 
+5)	Sort data <br> 
+6)	Select Nominal Attributes<br><br> 
+<br><img src="data:image/png;base64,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" alt ="h" width ="350" height ="350"><br><br> 
+
+</section> 
+<br><br> 
+<section id ="spatial" style ="background-color :blue"> 
+<font color ="white"> 
+	Spatial databases & text databases --- spatial databases are derived from geo-spatial consortium and used to draw 3d geometric shapes,<br> 
+ can add onto or modify existing 3d geometric shapes, observer re _ and endowed with 3d spatial indexes as HH Code and Z Order .<br> 
+ text databases are available in word documents and text files and respond to Ad Hoc queries <br><br> 
+</font></section> 
+<br><br> 
+
+<section id ="others" style ="background-color :yellow"> 
+	Where the data has outliers decision tree induction is used and binary trees are pruned to off set this kind of data through pre or post pruning ,<br> 
+ wherein post pruned trees are a reliable example .outliers analysis includes clustering or regression testing and clustering is preferred than regression testing <br><br> 
+
+	Data discretization deals with a continuous range of attributes in splitting or merging or concept hierarchy that creates a hierarchy of attributes ,<br> 
+ used in dimensional data reduction , data granularity levels <br><br> 
+	ETL  --- extract /transform /Load is imp pre processing in case of data staging and data acquisition components of a dwh and data mining .<br> 
+ enunciation to ETL is data cleaning that entails noise removal. The data is then extracted from dwh - a database . <br> 
+extracted data is transformed <br> 
+
+During Load of data , dwh is essentially offline . 3 types of Load include initial , incremental Load and full refresh .<br> 
+ incremental Load where changes occur increment wise and initial Load where all tables get  a full refresh <br><br> 
+
+
+	Types of attributes :<br> 
+<table width ="60%" border ="1"> 
+<tr><td>  
+	Nominal attributes </td><td>  data order is not imp though imp is difference in data intervals </td></tr> 
+
+<tr><td> 
+	Ordinal attributes </td><td>  imp is data order though not imp is difference in data intervals </td></tr> 
+
+<tr><td> 
+	Interval attributes </td><td>  imp is data order + difference in data intervals </td></tr> 
+
+<tr><td> 
+	Ratio attributes  </td>?<td>  imp is data order , difference in data intervals and a 0.0 where 0.0 = no data </td></tr></table> 
+
+
+</section> 
+
+
+<section id ="decision tree" style ="background-color :white"> 
+decision tree is based on ID3 Algorithm that finds data homogeneity and Entropy finds to what extent data is homogeneous , we can find Entropy <br> 
+from a freq. table . information gain is rel. entropy reduction. we can construct a decision tree by computing info. gain for each variable <br> 
+summing info gains till a max that renders entropy a min 
+<br><br></section>
+<br><br> 
+
+<section id ="datamining" style ="background-color :pink"> 
+	Types of data mining :<br> 
+<table width ="60%" bgcolor ="pink"  border ="1"> 
+<tr><td>  
+a)	Data characterization </td><td>  target attributes of a data sample or population</td></tr> 
+
+<tr><td>  
+b)	Data discrimination </td><td>  target attributes of a data sample against contrary data </td></tr> 
+
+
+<tr><td> 
+c)	Association rule mining </td><td>  finds freq patterns + correlated data and uses support endowed with a support count , confidence<br> 
+ where antecedent follows consequent and general measure , lift , that finds rule interestingness , 0<lift<1. All strong Association rules are not interesting <br> 
+and correlation does not imply causation.the Apriori property => mean of sum of sequential patterns < sequential subpatterns . Apriori algorithm uses join and <br> 
+ prune wherein “join” , link each of k+1 items from k data to itself , in “prune”, iterates in k no of passes </td></tr> 
+
+
+<tr><td> 
+d)	Classification </td><td> discrete unordered data and causes grouping of similar data . unlike eager type , lazy classifiers = unsupervised learning where <br> 
+target attributes or end result not explicit . unlike eager classifiers , lazy classifiers ---- complex data examples of eager type ---<br> 
+ Bayesian, decision trees examples of lazy classification  ----- clustering , CBR</td></tr> 
+<tr><td>  
+e)	Regression</td><td>  past examples . linear regression  finds a st line between 1 predictor and 1 response variable and non –linear regression<br> 
+ finds a quadratic equation  between 2 or >2 predictors and 1 response variables </td></tr> 
+<tr><td> 
+f)	Clustering </td><td>  a hierarchical data decomposition  can be agglomerative , divisive and k nearest neighbor classification that work on only labeled data </td></tr> 
+
+<tr><td> 
+g)	Outliers analysis </td><td>  clustering preferred than regression </td></tr> 
+</table> 
+</section> 
+<br><br> 
+<footer style ="background-color :white"> 
+<h2> from <a target ="_blank" href ="mailTo:ratulxx@gmail.com"> ratulxx@gmail.com </a></h2> 
+<br></footer> 
+</body> 
+</html> 
+
+
+
+
+
+ 
+ 
